@@ -16,3 +16,11 @@ lint:
 
 clean:
 	rm -rf bin
+
+help:
+	@echo "Available targets:"
+	@echo "  build       - Build the application"
+	@echo "  run	     - Build and run the application"
+	@echo "  test        - Run tests"
+	@echo "  lint        - Run linter"
+	@echo "  clean       - Remove binaries"
